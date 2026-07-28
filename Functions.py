@@ -1,6 +1,11 @@
 # Function Definition
-def func():
+def greet():
     print("Hello, World")
 
 # Function Call
-func()
+greet()
+
+# Anonymous Function (Lambda Function)
+sqr = lambda var: var * var
+
+print(sqr(5))
